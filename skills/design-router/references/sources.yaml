@@ -21,14 +21,22 @@ sources:
   - {id: mermaid, category: diagram_language, repo: https://github.com/mermaid-js/mermaid, use_for: [architecture, flowchart, sequence_diagram], role: implementation_dependency}
   - {id: d3, category: visualization_library, repo: https://github.com/d3/d3, use_for: [custom_data_visualization], role: advanced_implementation_dependency}
   # --- Software development & agents (critical) ---
-  - {id: superpowers, category: dev_skill_framework, repo: https://github.com/obra/superpowers, use_for: [software_development, planning, tdd, debugging, code_review, agent_workflow], role: primary_for_dev_process}
-  - {id: mattpocock-skills, category: dev_skill_collection, repo: https://github.com/mattpocock/skills, use_for: [software_development, typescript, testing, refactoring, engineering_practice], role: primary_or_supporting}
-  - {id: anthropic-mcp-builder, category: agent_skill, repo: https://github.com/anthropics/skills/tree/main/skills/mcp-builder, use_for: [mcp_server, tool_building, agent_tools], role: primary_for_mcp}
-  - {id: anthropic-skill-creator, category: agent_skill, repo: https://github.com/anthropics/skills/tree/main/skills/skill-creator, use_for: [skill_authoring, skill_evaluation], role: primary_for_skill_authoring}
-  - {id: anthropic-claude-api, category: agent_skill, repo: https://github.com/anthropics/skills/tree/main/skills/claude-api, use_for: [llm_api, agent_building, tool_use, prompt_caching], role: primary_for_claude_api}
-  - {id: anthropic-webapp-testing, category: dev_skill, repo: https://github.com/anthropics/skills/tree/main/skills/webapp-testing, use_for: [e2e_testing, playwright, browser_qa], role: primary_for_web_testing}
-  - {id: vercel-react-best-practices, category: dev_skill, repo: https://github.com/vercel-labs/agent-skills/tree/main/skills/react-best-practices, use_for: [react, nextjs, performance, code_review], role: primary_for_react}
-  - {id: vercel-deploy, category: dev_skill, repo: https://github.com/vercel-labs/agent-skills/tree/main/skills/deploy-to-vercel, use_for: [deployment, vercel, ci_cd], role: supporting}
-  - {id: playwright-mcp, category: agent_tool, repo: https://github.com/microsoft/playwright-mcp, use_for: [browser_automation, e2e_testing, agent_browsing], role: implementation_dependency}
-  - {id: mcp-servers, category: agent_tool_collection, repo: https://github.com/modelcontextprotocol/servers, use_for: [mcp_server, agent_tools, reference_implementations], role: reference}
-  - {id: langchain, category: agent_framework, repo: https://github.com/langchain-ai/langchain, use_for: [agent_building, rag, llm_apps], role: optional_framework}
+  - {id: superpowers, stars: 340592, category: dev_skill_framework, repo: https://github.com/obra/superpowers, use_for: [software_development, planning, tdd, debugging, code_review, agent_workflow], role: primary_for_dev_process}
+  - {id: mattpocock-skills, stars: 352394, category: dev_skill_collection, repo: https://github.com/mattpocock/skills, use_for: [software_development, typescript, testing, refactoring, engineering_practice], role: primary_or_supporting}
+  - {id: anthropic-mcp-builder, stars: 209640, category: agent_skill, repo: https://github.com/anthropics/skills/tree/main/skills/mcp-builder, use_for: [mcp_server, tool_building, agent_tools], role: primary_for_mcp}
+  - {id: anthropic-skill-creator, stars: 209640, category: agent_skill, repo: https://github.com/anthropics/skills/tree/main/skills/skill-creator, use_for: [skill_authoring, skill_evaluation], role: primary_for_skill_authoring}
+  - {id: anthropic-claude-api, stars: 209640, category: agent_skill, repo: https://github.com/anthropics/skills/tree/main/skills/claude-api, use_for: [llm_api, agent_building, tool_use, prompt_caching], role: primary_for_claude_api}
+  - {id: anthropic-webapp-testing, stars: 209640, category: dev_skill, repo: https://github.com/anthropics/skills/tree/main/skills/webapp-testing, use_for: [e2e_testing, playwright, browser_qa], role: primary_for_web_testing}
+  - {id: vercel-react-best-practices, stars: 36104, category: dev_skill, repo: https://github.com/vercel-labs/agent-skills/tree/main/skills/react-best-practices, use_for: [react, nextjs, performance, code_review], role: primary_for_react}
+  - {id: vercel-deploy, stars: 36104, category: dev_skill, repo: https://github.com/vercel-labs/agent-skills/tree/main/skills/deploy-to-vercel, use_for: [deployment, vercel, ci_cd], role: supporting}
+  - {id: playwright-mcp, stars: 41226, category: agent_tool, repo: https://github.com/microsoft/playwright-mcp, use_for: [browser_automation, e2e_testing, agent_browsing], role: implementation_dependency}
+  - {id: mcp-servers, stars: 93008, category: agent_tool_collection, repo: https://github.com/modelcontextprotocol/servers, use_for: [mcp_server, agent_tools, reference_implementations], role: reference}
+  - {id: langchain, stars: 150935, category: agent_framework, repo: https://github.com/langchain-ai/langchain, use_for: [agent_building, rag, llm_apps], role: optional_framework}
+  # --- Most popular on GitHub by stars (checked 2026-12-19) ---
+  - {id: gstack, category: dev_skill_framework, repo: https://github.com/garrytan/gstack, stars: 144914, use_for: [code_review, qa, agent_workflow, shipping], role: primary_or_supporting}
+  - {id: awesome-claude-skills, category: curated_index, repo: https://github.com/ComposioHQ/awesome-claude-skills, stars: 81879, use_for: [skill_discovery], role: reference}
+  - {id: crewai, category: agent_framework, repo: https://github.com/crewAIInc/crewAI, stars: 62032, use_for: [multi_agent, agent_orchestration], role: optional_framework}
+  - {id: autogen, category: agent_framework, repo: https://github.com/microsoft/autogen, stars: 62006, use_for: [multi_agent, agent_orchestration], role: optional_framework}
+  - {id: awesome-claude-code, category: curated_index, repo: https://github.com/hesreallyhim/awesome-claude-code, stars: 60329, use_for: [skill_discovery, agent_resources], role: reference}
+  - {id: openai-agents, category: agent_framework, repo: https://github.com/openai/openai-agents-python, stars: 31366, use_for: [multi_agent, agent_building], role: optional_framework}
+  - {id: stagehand, category: agent_tool, repo: https://github.com/browserbase/stagehand, stars: 26370, use_for: [browser_automation, agent_browsing, web_extraction], role: implementation_dependency}

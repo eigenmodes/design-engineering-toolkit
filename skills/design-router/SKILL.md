@@ -51,7 +51,7 @@ Choose the smallest effective set of design resources. Distinguish design skills
 - Return prioritized findings with location, user impact, and a specific fix.
 
 ## Software development
-- Primary: Superpowers for process (planning, TDD, systematic debugging, code review); Matt Pocock skills for engineering practice, especially TypeScript.
+- Primary: Superpowers for process (planning, TDD, systematic debugging, code review); Matt Pocock skills for engineering practice, especially TypeScript. These are the two most-starred skill collections on GitHub (350k+ and 340k stars, checked 2026-12-19); gstack (145k) is the main alternative for review/QA/shipping workflow.
 - React/Next.js performance or review: Vercel React Best Practices.
 - Fetch only the chosen skill folder from upstream; do not vendor whole upstream repositories.
 
@@ -63,7 +63,8 @@ Choose the smallest effective set of design resources. Distinguish design skills
 - MCP server or agent tools: Anthropic MCP Builder, with modelcontextprotocol/servers as reference implementations.
 - Claude API, tool use, prompt caching: Anthropic Claude API skill.
 - Writing or evaluating a new skill: Anthropic Skill Creator.
-- LangChain only when a framework is genuinely needed; prefer direct API + tools for small agents.
+- LangChain only when a framework is genuinely needed; prefer direct API + tools for small agents. Most-starred agent frameworks: LangChain (151k), CrewAI (62k), AutoGen (62k), OpenAI Agents SDK (31k).
+- Discovering more skills: ComposioHQ/awesome-claude-skills (82k stars) and hesreallyhim/awesome-claude-code (60k) are the most popular curated indexes; treat them as discovery, not vetted quality.
 
 ## Selection constraints
 - Prefer existing sources and the current frontend stack.
