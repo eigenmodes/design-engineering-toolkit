@@ -1,6 +1,6 @@
 ---
 name: design-router
-description: Routes design, visual-production, software-development, and agent-building requests to the most suitable skill, UI component system, charting engine, presentation tool, dev methodology, or agent tool. Use for websites, landing pages, apps, dashboards, NOC interfaces, executive presentations, diagrams, infographics, design reviews, coding, debugging, testing, code review, MCP servers, and building agents or skills.
+description: Routes design, visual-production, software-development, and agent-building requests to the most suitable skill, UI component system, charting engine, presentation tool, dev methodology, or agent tool. Use for websites, landing pages, apps, dashboards, NOC interfaces, executive and creative/agency-level presentations, diagrams, infographics, design reviews, coding, debugging, testing, code review, MCP servers, and building agents or skills.
 ---
 
 # Design Router
@@ -34,8 +34,21 @@ Choose the smallest effective set of design resources. Distinguish design skills
 - Topology: React Flow.
 - Prioritize scanability, status semantics, time range, filters, drill-down, freshness, empty/error states, and evidence. Never fabricate metrics or thresholds.
 
+## Creative / agency-level presentation
+Use when the deck must look studio-made: pitch decks, launches, brand or customer-facing decks where visual quality is the point.
+- Primary: Huashu Design (deck module). It sets the bar ("nobody should be able to tell AI made it"), runs the three-direction gate from six direction cards (best designer for the subject, a real reference deconstructed, a style-library draw), demands hero material per direction, and runs a screenshot polish loop.
+- Supporting: Frontend Slides (bold template pack, 16:9 HTML stage, animation patterns) and Emil Kowalski skills (motion, easing, timing).
+- Review gate: Taste Skill before anything is shown to the user.
+- Hero material first: real product UI, brand assets, photography or generated images, procedural textures, data drawn as images, giant type. Never three directions of type-only layouts.
+- Avoid the model's default look (warm cream background, high-contrast serif titles, terracotta accent, all-caps eyebrow labels, 01/02/03 numbering when content is not a sequence) and template decoration ("A · B · C" middot chains, one recolored word, trailing arrows, emoji icons, left-border cards, purple gradients). Three directions must not be three skins of one layout.
+- Data slides: do not default to "three big numbers + a bar chart"; first decide the relation (proportion, change, composition, comparison, scale) and draw that.
+- Readability floor for decks: body ≥ 24px, labels ≥ 16px at 1920×1080, contrast ≥ 4.5:1.
+- Delivery: HTML deck first, then PDF with vector text, then editable PPTX built from the rendered HTML (no image-only PPTX).
+- Needs from the user, ask once: licensed display fonts for the deck's language (Hebrew needs real display faces), 3–5 hero images or an image-generation route, 2–3 reference decks they consider the right level.
+
 ## Executive presentation / PowerPoint
 - Editable PPTX: PPT Master, with Huashu for art direction and Visual Explainer for technical diagrams.
+- If the executive deck must also look studio-level, route to Creative / agency-level presentation and keep this section's content rules.
 - HTML presentation: Frontend Slides.
 - Guizang PPT is an alternative editorial workflow.
 - Keep one message per slide, evidence-backed metrics, and a clear decision or ask. Do not invent impact numbers.

@@ -29,6 +29,18 @@ routes:
     optional_libraries: [shadcn-ui, recharts, apache-echarts, react-flow]
     chart_selection: {react_simple_charts: recharts, dense_operational_visualization: apache-echarts, topology_and_node_edge: react-flow}
     output_checks: [scanability, severity_semantics, freshness, filters, drill_down, empty_error_states, responsive]
+  creative_presentation:
+    match: [creative_deck, agency_deck, pitch_deck, launch_deck, brand_presentation, studio_level_slides, customer_facing_deck]
+    primary: [huashu-design]
+    supporting: [frontend-slides, emil-kowalski-skills]
+    review_gate: [taste-skill]
+    require_hero_material_per_direction: true
+    direction_cards: {count: 6, logics: [best_designer_for_subject, real_reference_deconstructed, style_library_draw], build_full: 3, slides_per_direction: 2}
+    polish_loop: {rounds_per_direction_draft: 1, rounds_final: 2}
+    avoid: [model_default_look, three_skins_one_layout, template_decoration, three_big_numbers_plus_bar_chart, placeholder_only_slides]
+    delivery: [html_deck, pdf_vector_text, editable_pptx_from_rendered_html]
+    ask_once_for: [licensed_display_fonts, hero_images_or_generation_route, reference_decks]
+    output_checks: [not_recognizably_ai, one_message_per_slide, hero_material_present, readability_floor_deck, evidence_backed_numbers, editable_output]
   executive_presentation:
     match: [executive_presentation, board_deck, powerpoint, pptx]
     primary: [ppt-master]
