@@ -1,6 +1,6 @@
 ---
 name: design-router
-description: Routes design and visual-production requests to the most suitable design skill, UI component system, charting engine, or presentation tool. Use for websites, landing pages, apps, dashboards, NOC interfaces, executive presentations, diagrams, infographics, and design reviews.
+description: Routes design, visual-production, software-development, and agent-building requests to the most suitable skill, UI component system, charting engine, presentation tool, dev methodology, or agent tool. Use for websites, landing pages, apps, dashboards, NOC interfaces, executive presentations, diagrams, infographics, design reviews, coding, debugging, testing, code review, MCP servers, and building agents or skills.
 ---
 
 # Design Router
@@ -9,7 +9,7 @@ description: Routes design and visual-production requests to the most suitable d
 Choose the smallest effective set of design resources. Distinguish design skills, component systems, visualization engines, and presentation generators. The source catalog is in references/sources.yaml; routing rules are in references/routing.yaml.
 
 ## Routing procedure
-1. Identify the deliverable: website, app, dashboard, presentation, diagram, or review.
+1. Identify the deliverable: website, app, dashboard, presentation, diagram, review, code change, test suite, or agent/tool.
 2. Identify audience, primary task, target device, output format, brand assets, and implementation stack.
 3. Select one primary design skill and at most two supporting resources. Add a component or visualization library only when implementation requires it.
 4. For a new visual experience, present three materially different art-direction options and wait for the user's selection. Skip this for small fixes or an already-approved design.
@@ -49,6 +49,21 @@ Choose the smallest effective set of design resources. Distinguish design skills
 ## Design review / redesign
 - Primary: Taste Skill for design taste and clarity; Impeccable for concrete UI critique.
 - Return prioritized findings with location, user impact, and a specific fix.
+
+## Software development
+- Primary: Superpowers for process (planning, TDD, systematic debugging, code review); Matt Pocock skills for engineering practice, especially TypeScript.
+- React/Next.js performance or review: Vercel React Best Practices.
+- Fetch only the chosen skill folder from upstream; do not vendor whole upstream repositories.
+
+## Testing / QA
+- Primary: Anthropic Webapp Testing with Playwright for real-browser E2E checks.
+- Playwright MCP when an agent must drive the browser itself.
+
+## Agents, MCP, and skill authoring
+- MCP server or agent tools: Anthropic MCP Builder, with modelcontextprotocol/servers as reference implementations.
+- Claude API, tool use, prompt caching: Anthropic Claude API skill.
+- Writing or evaluating a new skill: Anthropic Skill Creator.
+- LangChain only when a framework is genuinely needed; prefer direct API + tools for small agents.
 
 ## Selection constraints
 - Prefer existing sources and the current frontend stack.

@@ -20,3 +20,15 @@ sources:
   - {id: react-flow, category: visualization_library, repo: https://github.com/xyflow/xyflow, use_for: [topology, node_edge_diagram, workflow_editor], role: implementation_dependency}
   - {id: mermaid, category: diagram_language, repo: https://github.com/mermaid-js/mermaid, use_for: [architecture, flowchart, sequence_diagram], role: implementation_dependency}
   - {id: d3, category: visualization_library, repo: https://github.com/d3/d3, use_for: [custom_data_visualization], role: advanced_implementation_dependency}
+  # --- Software development & agents (critical) ---
+  - {id: superpowers, category: dev_skill_framework, repo: https://github.com/obra/superpowers, use_for: [software_development, planning, tdd, debugging, code_review, agent_workflow], role: primary_for_dev_process}
+  - {id: mattpocock-skills, category: dev_skill_collection, repo: https://github.com/mattpocock/skills, use_for: [software_development, typescript, testing, refactoring, engineering_practice], role: primary_or_supporting}
+  - {id: anthropic-mcp-builder, category: agent_skill, repo: https://github.com/anthropics/skills/tree/main/skills/mcp-builder, use_for: [mcp_server, tool_building, agent_tools], role: primary_for_mcp}
+  - {id: anthropic-skill-creator, category: agent_skill, repo: https://github.com/anthropics/skills/tree/main/skills/skill-creator, use_for: [skill_authoring, skill_evaluation], role: primary_for_skill_authoring}
+  - {id: anthropic-claude-api, category: agent_skill, repo: https://github.com/anthropics/skills/tree/main/skills/claude-api, use_for: [llm_api, agent_building, tool_use, prompt_caching], role: primary_for_claude_api}
+  - {id: anthropic-webapp-testing, category: dev_skill, repo: https://github.com/anthropics/skills/tree/main/skills/webapp-testing, use_for: [e2e_testing, playwright, browser_qa], role: primary_for_web_testing}
+  - {id: vercel-react-best-practices, category: dev_skill, repo: https://github.com/vercel-labs/agent-skills/tree/main/skills/react-best-practices, use_for: [react, nextjs, performance, code_review], role: primary_for_react}
+  - {id: vercel-deploy, category: dev_skill, repo: https://github.com/vercel-labs/agent-skills/tree/main/skills/deploy-to-vercel, use_for: [deployment, vercel, ci_cd], role: supporting}
+  - {id: playwright-mcp, category: agent_tool, repo: https://github.com/microsoft/playwright-mcp, use_for: [browser_automation, e2e_testing, agent_browsing], role: implementation_dependency}
+  - {id: mcp-servers, category: agent_tool_collection, repo: https://github.com/modelcontextprotocol/servers, use_for: [mcp_server, agent_tools, reference_implementations], role: reference}
+  - {id: langchain, category: agent_framework, repo: https://github.com/langchain-ai/langchain, use_for: [agent_building, rag, llm_apps], role: optional_framework}

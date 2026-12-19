@@ -51,6 +51,31 @@ routes:
     primary: [taste-skill]
     supporting: [impeccable, vercel-agent-skills]
     output_checks: [prioritized_findings, user_impact, actionable_fixes, tested_viewports]
+  software_development:
+    match: [coding, feature_implementation, refactoring, bug_fix, api, backend, frontend_code]
+    primary: [superpowers, mattpocock-skills]
+    supporting: [vercel-react-best-practices]
+    output_checks: [tests_pass, no_regressions, typecheck, lint, minimal_diff]
+  debugging_and_review:
+    match: [debugging, code_review, root_cause, failing_tests]
+    primary: [superpowers]
+    supporting: [mattpocock-skills]
+    output_checks: [reproduced_first, root_cause_stated, regression_test_added]
+  testing_qa:
+    match: [e2e_testing, browser_qa, playwright, test_automation]
+    primary: [anthropic-webapp-testing]
+    supporting: [playwright-mcp, superpowers]
+    output_checks: [real_browser_run, screenshots_or_traces, flaky_checks]
+  agent_and_mcp_building:
+    match: [agent, mcp_server, tool_use, llm_app, skill_authoring, rag]
+    primary: [anthropic-mcp-builder, anthropic-claude-api]
+    supporting: [anthropic-skill-creator, mcp-servers, langchain]
+    output_checks: [tool_schemas_validated, error_handling, eval_or_smoke_test, no_secrets_in_code]
+  deployment:
+    match: [deploy, vercel, ci_cd, release]
+    primary: [vercel-deploy]
+    supporting: [superpowers]
+    output_checks: [build_passes, env_vars_checked, rollback_path]
 ambiguity_policy:
   ask_one_question_if: [output_format_changes_tool_choice, platform_is_unknown_and_material, brand_assets_are_required_but_missing]
   otherwise: infer_from_request_and_state_assumption
