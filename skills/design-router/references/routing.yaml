@@ -5,6 +5,7 @@ default_policy:
   load_all_sources: false
   require_three_directions_for_new_visual_experience: true
   require_user_approval_before_new_direction_implementation: true
+  coding_baseline: karpathy-guidelines   # always on for code work, in addition to the route's skills; does not count toward max_primary_skills
 routes:
   website_landing_page:
     match: [website, landing_page, marketing_site, product_site]
@@ -65,11 +66,13 @@ routes:
     output_checks: [prioritized_findings, user_impact, actionable_fixes, tested_viewports]
   software_development:
     match: [coding, feature_implementation, refactoring, bug_fix, api, backend, frontend_code]
+    baseline: [karpathy-guidelines]
     primary: [superpowers, mattpocock-skills]
     supporting: [vercel-react-best-practices]
-    output_checks: [tests_pass, no_regressions, typecheck, lint, minimal_diff]
+    output_checks: [tests_pass, no_regressions, typecheck, lint, minimal_diff, every_changed_line_traces_to_request, assumptions_stated]
   debugging_and_review:
     match: [debugging, code_review, root_cause, failing_tests]
+    baseline: [karpathy-guidelines]
     primary: [superpowers]
     supporting: [mattpocock-skills]
     output_checks: [reproduced_first, root_cause_stated, regression_test_added]

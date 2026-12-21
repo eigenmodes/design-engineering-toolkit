@@ -21,6 +21,7 @@ sources:
   - {id: mermaid, category: diagram_language, repo: https://github.com/mermaid-js/mermaid, use_for: [architecture, flowchart, sequence_diagram], role: implementation_dependency}
   - {id: d3, category: visualization_library, repo: https://github.com/d3/d3, use_for: [custom_data_visualization], role: advanced_implementation_dependency}
   # --- Software development & agents (critical) ---
+  - {id: karpathy-guidelines, stars: 226645, stars_checked: 2026-10-30, category: dev_skill, repo: https://github.com/multica-ai/andrej-karpathy-skills, use_for: [coding_guardrails, software_development, refactoring, bug_fix, code_review], role: baseline_for_all_code, vendored: skills/karpathy-guidelines}
   - {id: superpowers, stars: 340592, category: dev_skill_framework, repo: https://github.com/obra/superpowers, use_for: [software_development, planning, tdd, debugging, code_review, agent_workflow], role: primary_for_dev_process}
   - {id: mattpocock-skills, stars: 352394, category: dev_skill_collection, repo: https://github.com/mattpocock/skills, use_for: [software_development, typescript, testing, refactoring, engineering_practice], role: primary_or_supporting}
   - {id: anthropic-mcp-builder, stars: 209640, category: agent_skill, repo: https://github.com/anthropics/skills/tree/main/skills/mcp-builder, use_for: [mcp_server, tool_building, agent_tools], role: primary_for_mcp}

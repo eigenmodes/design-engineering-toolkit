@@ -64,9 +64,10 @@ Use when the deck must look studio-made: pitch decks, launches, brand or custome
 - Return prioritized findings with location, user impact, and a specific fix.
 
 ## Software development
+- Baseline for every code change, whatever else is loaded: Karpathy Guidelines (`skills/karpathy-guidelines`, vendored, works offline; 226k stars, checked 2026-10-30). It says what not to do: no silent assumptions, nothing speculative, surgical diffs only, and a verifiable goal before coding. Worked examples: `skills/karpathy-guidelines/references/EXAMPLES.md`.
 - Primary: Superpowers for process (planning, TDD, systematic debugging, code review); Matt Pocock skills for engineering practice, especially TypeScript. These are the two most-starred skill collections on GitHub (350k+ and 340k stars, checked 2026-12-19); gstack (145k) is the main alternative for review/QA/shipping workflow.
 - React/Next.js performance or review: Vercel React Best Practices.
-- Fetch only the chosen skill folder from upstream; do not vendor whole upstream repositories.
+- Fetch only the chosen skill folder from upstream; do not vendor whole upstream repositories. The one exception is Karpathy Guidelines (see its NOTICE.md).
 
 ## Testing / QA
 - Primary: Anthropic Webapp Testing with Playwright for real-browser E2E checks.
